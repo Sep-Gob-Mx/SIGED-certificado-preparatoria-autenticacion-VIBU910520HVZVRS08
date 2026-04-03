@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-VIBU910520HVZVRS08
+VIBU910520HVZVRS08
